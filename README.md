@@ -1,10 +1,25 @@
+<div align="center">
+
+<img src="./favicon.svg" alt="CV & Portfolio Studio logo" width="72" height="72">
+
 # CV & Portfolio Studio
 
-A bilingual (Serbian and English) website for two services: professional CV editing and personal portfolio websites. This repository holds only the published static build. The source code is maintained privately.
+**Your CV. Your portfolio website.**
 
-**Live site:** [Serbian](https://danilo3110.github.io/cv-portfolio-studio/) · [English](https://danilo3110.github.io/cv-portfolio-studio/en/)
+A bilingual (Serbian and English) website for two services: professional CV editing and personal portfolio
+websites. Prerendered for each language, fast to load and easy to find in search.
 
-![CV & Portfolio Studio social preview](og-image.png)
+[**Serbian site →**](https://danilo3110.github.io/cv-portfolio-studio/) &nbsp;·&nbsp; [**English site →**](https://danilo3110.github.io/cv-portfolio-studio/en/)
+
+![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![EmailJS](https://img.shields.io/badge/EmailJS-FF6B35?logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages&logoColor=white)
+
+</div>
+
+![Home page with both services and prices](./.github/screenshots/home.png)
 
 ## Features
 
@@ -16,6 +31,16 @@ A bilingual (Serbian and English) website for two services: professional CV edit
 - **Light and dark theme**, remembered between visits, plus a skip link and reduced-motion support.
 - **SEO:** each language has its own prerendered HTML with canonical and `hreflang` links, schema.org `ProfessionalService` data, Open Graph image, `sitemap.xml`, `robots.txt` and a bilingual 404 page.
 
+| Services and pricing | CV before and after |
+|---|---|
+| ![Two services with what each includes](./.github/screenshots/services.png) | ![Example CV before and after editing](./.github/screenshots/cv-before-after.png) |
+| **The author's portfolio as an example (dark theme)** | **Process and FAQ** |
+| ![Portfolio example section in the dark theme](./.github/screenshots/work-dark.png) | ![Four-step process and FAQ](./.github/screenshots/process.png) |
+
+### On a phone
+
+![CV & Portfolio Studio on a phone: home, pricing in the dark theme and CV examples](./.github/screenshots/mobile.png)
+
 ## Tech stack
 
 - React 19 and TypeScript, built with Vite
@@ -26,6 +51,8 @@ A bilingual (Serbian and English) website for two services: professional CV edit
 
 ## Repository contents
 
+This repository holds only the published static build. The source code is maintained privately.
+
 ```
 .
 ├── index.html             # Serbian page (default language)
@@ -35,6 +62,7 @@ A bilingual (Serbian and English) website for two services: professional CV edit
 ├── og-image.png           # social preview image
 ├── portfolio-preview.png  # screenshot of the author's portfolio, used on the site
 ├── favicon.svg, robots.txt, sitemap.xml
+├── .github/screenshots/   # images used in this README
 └── .nojekyll              # tells GitHub Pages to serve files as-is
 ```
 
